@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  build:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/workspace
+      - cargo-cache:/cargo-cache
+    environment:
+      - CARGO_HOME=/cargo-cache
+    entrypoint: []
+
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/workspace
+      - cargo-cache:/cargo-cache
+    environment:
+      - CARGO_HOME=/cargo-cache
+    command: cargo test
+
+volumes:
+  cargo-cache:
