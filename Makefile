@@ -1,4 +1,4 @@
-.PHONY: all build test fmt fmt-check lint clean deploy-local
+.PHONY: all build test fmt fmt-check lint clean
 
 all: build test
 
@@ -19,6 +19,3 @@ lint:
 
 clean:
 	cargo clean
-
-deploy-local:
-	./scripts/deploy-local.sh
