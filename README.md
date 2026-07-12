@@ -1,6 +1,6 @@
 # FlowEscrow Contracts
 
-[![CI Status](https://github.com/sophiawilliamz/STELLAR/actions/workflows/ci.yml/badge.svg)](https://github.com/sophiawilliamz/STELLAR/actions/workflows/ci.yml)
+[![CI Status](https://github.com/sophiawilliamz/FlowEscrow/actions/workflows/ci.yml/badge.svg)](https://github.com/sophiawilliamz/FlowEscrow/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 Soroban smart contracts for **FlowEscrow** — decentralized real-time payroll and salary streaming on the Stellar blockchain.
